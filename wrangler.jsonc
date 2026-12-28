@@ -1,0 +1,6 @@
+// Cloudflare Workers: noviq.com.ar (sitio estático)
+{
+  "name": "noviq-web",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." }
+}
